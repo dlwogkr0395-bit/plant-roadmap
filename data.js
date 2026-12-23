@@ -7,7 +7,7 @@
 
 const DATA = {
   school: "거제공업고등학교",
-  updated: "2026-12-16",
+  updated: "2026-12-23",
   disclaimer: "학교 사정에 따라 내용이 바뀔 수 있습니다. 정확한 시험 일정은 큐넷(q-net.or.kr)에서 확인하세요.",
 
   // ---------------------------------------------------------------
@@ -337,15 +337,15 @@ const DATA = {
   //  only: 그 회차에만 시험이 있는 종목 (회차 이름 아래에 표시, 없으면 생략)
   // ---------------------------------------------------------------
   examSchedule: {
-    title: "2026년 기능사 시험 일정",
-    year: 2026, // 첫 화면 '다가오는 시험 일정' 계산에 사용 — 해가 바뀌면 함께 수정
+    title: "2027년 기능사 시험 일정",
+    year: 2027, // 첫 화면 '다가오는 시험 일정' 계산에 사용 — 해가 바뀌면 함께 수정
     note: "정확한 일정은 큐넷(q-net.or.kr)에서 '기능사 시험 일정'으로 확인하세요.",
     rounds: [
-      { round: "1회", writtenApply: "", written: "", writtenResult: "", practicalApply: "", practical: "3.14 ~ 4.1", practicalResult: "4.10" },
-      { round: "2회", only: "배관", writtenApply: "3.16 ~ 3.20", written: "4.4 ~ 4.9", writtenResult: "4.22", practicalApply: "4.27 ~ 4.30", practical: "5.30 ~ 6.14", practicalResult: "6.26" },
-      { round: "의무검정", writtenNote: "필기시험 면제자 검정 (일반인 필기 면제자 응시 불가)", practicalApply: "5.11 ~ 5.14", practical: "6.13 ~ 6.24", practicalResult: "7.10" },
-      { round: "3회", only: "선체건조", writtenApply: "6.8 ~ 6.11", written: "6.27 ~ 7.2", writtenResult: "7.15", practicalApply: "7.27 ~ 7.30", practical: "8.29 ~ 9.16", practicalResult: "10.2" },
-      { round: "4회", only: "선체설계 · 배관", writtenApply: "8.24 ~ 8.27", written: "9.16 ~ 9.21", writtenResult: "10.7", practicalApply: "10.12 ~ 10.15", practical: "11.14 ~ 12.2", practicalResult: "12.11" },
+      { round: "1회", writtenApply: "1.5 ~ 1.8", written: "1.19 ~ 1.23", writtenResult: "1.29", practicalApply: "2.2 ~ 2.5", practical: "3.13 ~ 3.31", practicalResult: "4.9 (2차 4.16)" },
+      { round: "2회", only: "배관", writtenApply: "3.15 ~ 3.19 (3.18 제외)", written: "4.3 ~ 4.8", writtenResult: "4.21", practicalApply: "4.26 ~ 4.29", practical: "5.29 ~ 6.13", practicalResult: "6.25 (2차 7.2)" },
+      { round: "의무검정", writtenNote: "산업수요 맞춤형 고등학교 및 특성화고 등 필기시험 면제자 검정 (일반 필기시험 면제자 응시 불가)", practicalApply: "5.10 ~ 5.14", practical: "6.12 ~ 6.23", practicalResult: "7.9 (2차 7.16)" },
+      { round: "3회", only: "선체건조", writtenApply: "6.7 ~ 6.10", written: "6.26 ~ 6.30", writtenResult: "7.7", practicalApply: "7.26 ~ 7.29", practical: "8.28 ~ 9.17", practicalResult: "9.24 (2차 9.30)" },
+      { round: "4회", only: "선체설계 · 배관", writtenApply: "8.23 ~ 8.26", written: "9.21 ~ 9.25", writtenResult: "9.30", practicalApply: "10.5 ~ 10.8", practical: "11.27 ~ 12.15", practicalResult: "12.24 (2차 12.31)" },
     ],
   },
 
